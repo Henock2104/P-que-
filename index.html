@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pâques - Vidéo</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Arrière-plan (image ou couleur sombre) */
+    background: url("bible3.jpg") no-repeat center/cover;
+}
+
+/* CADRE FLOU */
+.card {
+    width: 90%;
+    max-width: 500px;
+    padding: 15px;
+
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+
+    text-align: center;
+}
+
+/* VIDÉO */
+video {
+    width: 100%;
+    border-radius: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <video controls>
+        <source src="paque2.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la vidéo.
+    </video>
+</div>
+
+</body>
+</html>
